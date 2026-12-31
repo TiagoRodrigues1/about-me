@@ -1,20 +1,14 @@
 import React from "react";
-import Home from "components/Home";
-import About from "components/About";
-import NavBar from "components/NavBar";
-import Footer from "components/Footer";
+import Home from "./components/Home";
+import About from "./components/About";
+import NavBar from "./components/NavBar";
+import Footer from "./components/Footer";
 
 import { Route, Routes } from "react-router-dom";
 
 function App() {
   return (
     <section>
-      <head>
-        <style>
-          @import
-          url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;700&display=swap');
-        </style>
-      </head>
       <section className="section-body">
       <NavBar />
       <Routes>
